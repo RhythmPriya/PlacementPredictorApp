@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ── SECTION A: Screen Time (auto-detected) ─── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📱 Today's Screen Time"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="16dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView android:id="@+id/tvInstagram"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Instagram: Loading..." android:textSize="15sp"
+                    android:textColor="#E74C3C" android:layout_marginBottom="8dp"/>
+
+                <TextView android:id="@+id/tvWhatsApp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="WhatsApp: Loading..." android:textSize="15sp"
+                    android:textColor="#27AE60" android:layout_marginBottom="8dp"/>
+
+                <TextView android:id="@+id/tvTotalScreen"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Screen Time: Loading..." android:textSize="15sp"
+                    android:textColor="#3498DB" android:layout_marginBottom="8dp"/>
+
+                <TextView android:id="@+id/tvFrequency"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="App Launches: Loading..." android:textSize="15sp"
+                    android:textColor="#8E44AD"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── SECTION B: Study Profile ─────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📚 Your Study Profile"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:layout_marginBottom="8dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="16dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- DSA Hours -->
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="DSA Practice (hours per week)"
+                    android:textSize="14sp" android:textColor="#7F8C8D"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/etDsaHours"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="e.g. 10" android:inputType="numberDecimal"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Aptitude Score -->
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Aptitude Test Score (out of 100)"
+                    android:textSize="14sp" android:textColor="#7F8C8D"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/etAptitudeScore"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="e.g. 75" android:inputType="numberDecimal"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- CGPA — NEW -->
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Current CGPA (out of 10)"
+                    android:textSize="14sp" android:textColor="#7F8C8D"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/etCgpa"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="e.g. 8.2" android:inputType="numberDecimal"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- LeetCode Rating — NEW -->
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="LeetCode Rating (0 if not started)"
+                    android:textSize="14sp" android:textColor="#7F8C8D"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/etLeetcode"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="e.g. 1450" android:inputType="number"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Mock Interview Rating -->
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Mock Interview Rating (1–5 stars)"
+                    android:textSize="14sp" android:textColor="#7F8C8D"
+                    android:layout_marginBottom="4dp"/>
+                <RatingBar android:id="@+id/rbMockRating"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:numStars="5" android:stepSize="0.5" android:rating="0"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── SECTION C: Academic Background (saved, shown greyed out after first entry) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🎓 Academic Background"
+                android:textSize="18sp" android:textStyle="bold" android:textColor="#2C3E50"/>
+
+            <!-- Shows "Saved ✓" badge once profile is saved -->
+            <TextView android:id="@+id/tvProfileSaved"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Saved ✓" android:textSize="12sp"
+                android:textColor="#27AE60" android:visibility="gone"
+                android:background="#E8F8F0" android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"/>
+        </LinearLayout>
+
+        <!-- Info text shown once saved -->
+        <TextView android:id="@+id/tvProfileSavedHint"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Your academic background is saved. You only need to enter this once."
+            android:textSize="12sp" android:textColor="#27AE60"
+            android:layout_marginBottom="8dp" android:visibility="gone"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="24dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Class 10 % -->
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Class 10th Percentage"
+                    android:textSize="14sp" android:textColor="#7F8C8D"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/etClass10"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="e.g. 88.4" android:inputType="numberDecimal"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Class 12 % -->
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Class 12th Percentage"
+                    android:textSize="14sp" android:textColor="#7F8C8D"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/etClass12"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="e.g. 91.0" android:inputType="numberDecimal"
+                    android:layout_marginBottom="4dp"/>
+
+                <!-- Edit button shown after save -->
+                <Button android:id="@+id/btnEditProfile"
+                    android:layout_width="wrap_content" android:layout_height="36dp"
+                    android:text="Edit" android:textSize="12sp"
+                    android:backgroundTint="#ECF0F1" android:textColor="#7F8C8D"
+                    android:visibility="gone" android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Progress + Button -->
+        <ProgressBar android:id="@+id/progressBar"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center" android:visibility="gone"
+            android:layout_marginBottom="8dp"/>
+
+        <Button android:id="@+id/btnPredict"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:text="Predict Placement →" android:textSize="16sp"
+            android:backgroundTint="#2ECC71" android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+</ScrollView>

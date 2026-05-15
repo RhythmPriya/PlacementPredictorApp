@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F5F6FA">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="28dp" android:gravity="center">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🎓" android:textSize="64sp" android:layout_marginTop="24dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Create Account" android:textSize="26sp" android:textStyle="bold"
+            android:textColor="#2C3E50" android:layout_marginTop="12dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Start tracking your placement readiness"
+            android:textSize="14sp" android:textColor="#7F8C8D"
+            android:layout_marginBottom="28dp"/>
+
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp" app:cardElevation="4dp"
+            android:layout_marginBottom="20dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Full Name" android:textSize="13sp" android:textColor="#7F8C8D"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/etName"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Rahul Sharma" android:inputType="textPersonName"
+                    android:layout_marginBottom="16dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Email" android:textSize="13sp" android:textColor="#7F8C8D"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/etEmail"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="you@example.com" android:inputType="textEmailAddress"
+                    android:layout_marginBottom="16dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Password" android:textSize="13sp" android:textColor="#7F8C8D"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/etPassword"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Min 6 characters" android:inputType="textPassword"
+                    android:layout_marginBottom="16dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Confirm Password" android:textSize="13sp" android:textColor="#7F8C8D"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/etConfirmPassword"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Repeat password" android:inputType="textPassword"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <ProgressBar android:id="@+id/progressBar"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:visibility="gone" android:layout_marginBottom="8dp"/>
+
+        <Button android:id="@+id/btnRegister"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="Create Account" android:textSize="16sp"
+            android:backgroundTint="#2ECC71" android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView android:id="@+id/tvGoLogin"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Already have an account? Log in"
+            android:textSize="14sp" android:textColor="#3498DB" android:padding="8dp"/>
+    </LinearLayout>
+</ScrollView>
